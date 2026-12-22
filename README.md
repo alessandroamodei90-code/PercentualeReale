@@ -58,7 +58,8 @@ This was worked out from the binaries of macOS 26.7.5. The `PublishBatteryFactor
 
 [CPUFriend](https://github.com/acidanthera/CPUFriend) can load a board file with `PublishBatteryFactors = false`, and that
 did remove the stretching. On this laptop, though, the battery disappeared in both boots tried with it: ECEnabler was
-loaded but not working. The reason was not found, and it may not happen on yours.
+loaded but not working, and it may not happen on yours. (Found later: its hook on `AppleACPIEC` was sometimes missing; this
+laptop now reads the battery through an SSDT instead.)
 
 ## Build and install
 

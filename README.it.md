@@ -58,7 +58,8 @@ Tutto questo è stato ricavato dai binari di macOS 26.7.5. La chiave `PublishBat
 
 [CPUFriend](https://github.com/acidanthera/CPUFriend) può caricare un file di modello con `PublishBatteryFactors = false`,
 e così il ritocco spariva davvero. Su questo portatile però la batteria è sparita in entrambi gli avvii provati:
-ECEnabler era caricato ma non funzionava. Il motivo non è stato trovato, e sul tuo potrebbe non succedere.
+ECEnabler era caricato ma non funzionava, e sul tuo potrebbe non succedere. (Scoperto dopo: a volte mancava il suo aggancio ad
+`AppleACPIEC`; ora questo portatile legge la batteria con un SSDT.)
 
 ## Compilazione e installazione
 
