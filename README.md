@@ -69,6 +69,8 @@ Needs the Xcode Command Line Tools.
 ./kext/build.sh     # -> build/PercentualeReale.kext
 ```
 
+The compiled kext is also in the [Releases](../../releases) page.
+
 1. Copy `PercentualeReale.kext` to `EFI/OC/Kexts` and add it to `Kernel → Add` in `config.plist`. The script does both and
    saves the old `config.plist`:
    ```bash
